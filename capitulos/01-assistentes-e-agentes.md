@@ -81,20 +81,20 @@ Assistentes e agentes são muito úteis, mas **não são perfeitos**. Tenha semp
 
 ## 🧪 Experimente
 
-Abra um assistente de IA de sua preferência e faça este teste:
+A IA só sabe o que você conta a ela. Faça este teste para ver isso na prática:
 
-1. Primeiro, pergunte apenas:
+1. Em uma conversa nova, peça:
    ```
-   O que é um agente de IA?
+   Me indique um curso para eu aprender algo novo.
    ```
-2. Depois, em uma nova conversa, pergunte:
+2. Em outra conversa nova, peça algo parecido, mas **contando a sua situação real**. Por exemplo:
    ```
-   Explique o que é um agente de IA para alguém que nunca usou tecnologia, com um exemplo do dia a dia, em até 5 linhas.
+   Trabalho durante o dia e tenho cerca de 1 hora livre por noite. Quero aprender algo que me ajude a conseguir um emprego melhor, mas não posso pagar nada. Me indique 3 cursos gratuitos online, em português, e explique em uma frase por que cada um combina comigo.
    ```
 
-Compare as duas respostas. Qual foi mais útil para você? Por quê?
+Compare as duas respostas. Dependendo da IA, a primeira pode vir com opções genéricas, com várias perguntas de volta ou até com uma recomendação "no chute", já que ela não sabe nada sobre você. A segunda tende a ser muito mais útil, porque a IA finalmente sabe **para quem** está respondendo.
 
-A diferença entre elas é o assunto do próximo capítulo: **como escrever bons prompts**.
+Essa diferença é o tema dos próximos capítulos: **como escrever bons prompts** e **como dar o contexto certo**.
 
 ## 📝 Resumo
 
