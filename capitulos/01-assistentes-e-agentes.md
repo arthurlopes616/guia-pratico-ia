@@ -94,6 +94,8 @@ A IA só sabe o que você conta a ela. Faça este teste para ver isso na prátic
 
 Compare as duas respostas. Dependendo da IA, a primeira pode vir com opções genéricas, com várias perguntas de volta ou até com uma recomendação "no chute", já que ela não sabe nada sobre você. A segunda tende a ser muito mais útil, porque a IA finalmente sabe **para quem** está respondendo.
 
+> 💡 Nos testes feitos para este guia, o ChatGPT respondeu ao pedido vago com opções e perguntas, enquanto o Gemini recomendou um curso direto, sem perguntar nada. Cada ferramenta lida de um jeito com a falta de contexto.
+
 Essa diferença é o tema dos próximos capítulos: **como escrever bons prompts** e **como dar o contexto certo**.
 
 ## 📝 Resumo
