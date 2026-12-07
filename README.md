@@ -28,7 +28,7 @@ Este guia tenta preencher essa lacuna com:
 
 | # | Capítulo | Status |
 |---|----------|--------|
-| 01 | O que são assistentes e agentes de IA | 🔜 Em breve |
+| 01 | [O que são assistentes e agentes de IA](capitulos/01-assistentes-e-agentes.md) | ✅ Disponível |
 | 02 | Como escrever bons prompts | 🔜 Em breve |
 | 03 | Dando contexto: o segredo das boas respostas | 🔜 Em breve |
 | 04 | Revisando respostas: quando (não) confiar na IA | 🔜 Em breve |
